@@ -1,11 +1,17 @@
 # 🦾 LIFEOS — Your AI Academic Operating System
 
 ### From managing tasks to understanding the student.
+
 ## 🌐 Live Demo
 
 [![Live Demo](https://img.shields.io/badge/LIFEOS-Live_Demo-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lifeos-murex-two.vercel.app/)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/wUnT8jKcgSk)
 
-**Live Website:** [Explore LIFEOS](https://lifeos-murex-two.vercel.app/)
+**🌐 Live Website:** [Explore LIFEOS](https://lifeos-murex-two.vercel.app/)
+
+**🎥 Video Demo:** [Watch LIFEOS on YouTube](https://youtu.be/wUnT8jKcgSk)
+
+---
 
 ## 🌟 What is LIFEOS?
 
@@ -18,6 +24,8 @@ But these tools rarely understand the student as a whole.
 **LIFEOS aims to bring everything together into one intelligent academic ecosystem.**
 
 Instead of simply reminding students about tasks, LIFEOS aims to understand their academic situation, recognize priorities, identify weaknesses, and recommend meaningful actions.
+
+---
 
 ## 🎯 The Problem We're Solving
 
@@ -32,11 +40,14 @@ Students face several challenges throughout their academic journey:
 
 LIFEOS is being designed to address these problems through AI-driven academic intelligence.
 
+---
+
 ## 🧠 Core Intelligence Systems
 
 Our long-term product vision consists of six major systems.
 
 ### 1. Academic Brain
+
 A centralized academic knowledge system that understands and organizes:
 
 - College notes and PDFs
@@ -48,6 +59,7 @@ A centralized academic knowledge system that understands and organizes:
 Students can interact with their academic materials and receive context-aware explanations.
 
 ### 2. AI Study Planner
+
 An intelligent planning system that considers:
 
 - Subject priorities
@@ -60,6 +72,7 @@ An intelligent planning system that considers:
 Its objective is to create adaptive study schedules rather than static task lists.
 
 ### 3. Academic Command Center
+
 One centralized interface for managing:
 
 - College timetable
@@ -70,6 +83,7 @@ One centralized interface for managing:
 - Academic deadlines
 
 ### 4. Exam Preparation Engine
+
 A dedicated examination preparation system supporting:
 
 - Topic-wise revision
@@ -80,6 +94,7 @@ A dedicated examination preparation system supporting:
 - Personalized revision schedules
 
 ### 5. Progress Intelligence
+
 An intelligent academic progress system that aims to identify:
 
 - Strong and weak subjects
@@ -89,6 +104,7 @@ An intelligent academic progress system that aims to identify:
 - Overall preparation progress
 
 ### 6. Deadline & Risk Engine
+
 An intelligent decision system that analyzes upcoming academic responsibilities, identifies potential overload, and recommends changes to the student's schedule.
 
 ---
@@ -119,6 +135,8 @@ Learn from completed activities and adjust future recommendations.
 
 The goal is to make LIFEOS an intelligent system that continuously adapts to the student's academic journey.
 
+---
+
 ## 💡 What Makes LIFEOS Different?
 
 Traditional productivity applications primarily help users organize tasks and schedules.
@@ -136,6 +154,8 @@ LIFEOS aims to move beyond task management.
 
 **Our philosophy: Don't just manage the student's work. Understand the student.**
 
+---
+
 ## 👨‍🎓 Who Is LIFEOS For?
 
 - Undergraduate students
@@ -146,6 +166,8 @@ LIFEOS aims to move beyond task management.
 - Students managing multiple academic projects
 
 Our initial focus is on college students and their everyday academic challenges.
+
+---
 
 ## 💻 Current Prototype
 
@@ -165,13 +187,25 @@ It currently includes:
 
 These represent the existing prototype experience. The advanced academic intelligence systems described above are part of our development vision.
 
+---
+
 ## 🚀 Live Application
 
 **Experience the current LIFEOS prototype:**
 
-👉 https://lifeos-murex-two.vercel.app/
+👉 [https://lifeos-murex-two.vercel.app/](https://lifeos-murex-two.vercel.app/)
 
 The application can be accessed directly through a web browser.
+
+## 🎥 Project Video Demo
+
+Watch the LIFEOS prototype in action.
+
+[![LIFEOS Project Demo](https://img.youtube.com/vi/wUnT8jKcgSk/hqdefault.jpg)](https://youtu.be/wUnT8jKcgSk)
+
+▶️ **[Watch the Full Video Demo on YouTube](https://youtu.be/wUnT8jKcgSk)**
+
+---
 
 ## 🛠️ Technology Stack
 
@@ -196,36 +230,41 @@ As development progresses, we plan to explore:
 
 *Future technologies will be selected based on actual product requirements.*
 
+---
+
 ## 🏗️ Project Architecture
 
 Our intended high-level architecture:
 
 ```text
-                 LIFEOS
-                   |
+                LIFEOS
+                  |
           Student Interface
-                   |
-           Application Layer
-                   |
-          AI Intelligence Layer
-                   |
-      +------------+------------+
-      |            |            |
-  Academic     Planning      Progress
-   Brain       Engine       Intelligence
-      |            |            |
-      +------------+------------+
-                   |
+                  |
+          Application Layer
+                  |
+        AI Intelligence Layer
+                  |
+     +------------+------------+
+     |            |            |
+ Academic     Planning      Progress
+  Brain        Engine     Intelligence
+     |            |            |
+     +------------+------------+
+                  |
              Data Layer
-                   |
-       Student Academic Knowledge
+                  |
+      Student Academic Knowledge
 ```
 
 *This represents the proposed architecture, not the current implemented code structure.*
 
+---
+
 ## 🗺️ Development Roadmap
 
 ### Phase 1 — Foundation
+
 - [x] Initial React application
 - [x] Dashboard prototype
 - [x] Task management interface
@@ -233,6 +272,7 @@ Our intended high-level architecture:
 - [x] Initial deployment
 
 ### Phase 2 — Academic Transformation
+
 - [ ] Student-focused interface
 - [ ] Academic Brain
 - [ ] Study material intelligence
@@ -240,6 +280,7 @@ Our intended high-level architecture:
 - [ ] Examination planning
 
 ### Phase 3 — AI Intelligence
+
 - [ ] Personalized AI study planning
 - [ ] Academic memory
 - [ ] Progress intelligence
@@ -247,6 +288,7 @@ Our intended high-level architecture:
 - [ ] Deadline risk detection
 
 ### Phase 4 — Advanced Academic Ecosystem
+
 - [ ] Advanced examination engine
 - [ ] Practical and viva preparation
 - [ ] Intelligent academic recommendations
@@ -254,6 +296,8 @@ Our intended high-level architecture:
 - [ ] Expanded student integrations
 
 *Roadmap items are planned goals and are subject to change.*
+
+---
 
 ## ⚙️ Run LIFEOS Locally
 
@@ -299,9 +343,7 @@ npm run dev
 
 Visit:
 
-```text
-http://localhost:5173
-```
+[http://localhost:5173](http://localhost:5173)
 
 ### Other Commands
 
@@ -309,6 +351,8 @@ http://localhost:5173
 npm run build
 npm run preview
 ```
+
+---
 
 ## 📁 Project Structure
 
@@ -329,6 +373,8 @@ lifeos-app/
 └── postcss.config.js
 ```
 
+---
+
 ## 🔐 Our Development Philosophy
 
 We believe that building a powerful product is more important than launching quickly.
@@ -342,6 +388,8 @@ Our priorities:
 - Prioritize product functionality before monetization.
 
 We are currently focused on product development rather than subscription models or mobile application launches.
+
+---
 
 ## 🔮 Long-Term Vision
 
@@ -361,4 +409,8 @@ We want to rethink how students interact with technology throughout their educat
   Your Academic Life. One Intelligent System.
   <br/><br/>
   <i>Build First. Solve Real Problems. Make It Intelligent.</i>
+  <br/><br/>
+  <a href="https://lifeos-murex-two.vercel.app/">🌐 Live Website</a>
+  &nbsp; | &nbsp;
+  <a href="https://youtu.be/wUnT8jKcgSk">🎥 YouTube Demo</a>
 </p>
