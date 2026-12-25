@@ -2,8 +2,8 @@
 
 LIFEOS is a student planner built around one question. **What should I work on in the time I have today?** The dashboard brings deadlines, priorities and focus sessions together.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=vercel&logoColor=white)](https://lifeos-murex-two.vercel.app/)
-[![Watch Video](https://img.shields.io/badge/Watch_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/wUnT8jKcgSk)
+[![Live Demo](./docs/readme/live-demo.svg)](https://lifeos-murex-two.vercel.app/)
+[![Watch Video](./docs/readme/watch-video.svg)](https://youtu.be/wUnT8jKcgSk)
 
 [![LIFEOS daily briefing and task priorities](https://github.com/user-attachments/assets/434dca97-cf31-40fb-9e27-54de7cdaa4b5)](https://lifeos-murex-two.vercel.app/)
 

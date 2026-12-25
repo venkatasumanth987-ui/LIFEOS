@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="48" viewBox="0 0 156 48" role="img" aria-label="Live Demo">
+  <title>Live Demo</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.75"><stop stop-color="#c72042"/><stop offset="1" stop-color="#900d2e"/></linearGradient>
+  </defs>
+  <g transform="translate(0 1) scale(1)"><rect x=".5" y=".5" width="155" height="45" rx="23" fill="url(#bg)" stroke="#e75876"/><circle cx="30" cy="23" r="16" fill="#fff" opacity=".11"/><g transform="translate(18 11) scale(1)"><path fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M1 13h5l4-10 5 18 3-8h5"/></g><text x="54" y="28.5" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="16" fill="white" textLength="76" lengthAdjust="spacingAndGlyphs">Live Demo</text></g>
+</svg>
