@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 334" width="1080" height="334" font-family="Arial, sans-serif">
+<rect width="1080" height="334" rx="18" fill="#101a2c"/>
+<text x="42" y="43" fill="#a2ecc6" font-size="18" font-weight="700">LIFEOS    /    02</text>
+<text x="42" y="90" fill="#ffffff" font-size="34" font-weight="700">One free hour between classes</text>
+<text x="42" y="162" fill="#ffffff" font-size="22" font-weight="400">Lab report</text>
+<rect x="272" y="141" width="537" height="26" rx="5" fill="#253655"/>
+<rect x="272" y="141" width="358" height="26" rx="5" fill="#91a6c9"/>
+<text x="834" y="163" fill="#ffffff" font-size="23" font-weight="700">40 min</text>
+<text x="42" y="235" fill="#ffffff" font-size="22" font-weight="400">Quiz revision</text>
+<rect x="272" y="214" width="537" height="26" rx="5" fill="#253655"/>
+<rect x="272" y="214" width="179" height="26" rx="5" fill="#a2ecc6"/>
+<text x="834" y="236" fill="#ffffff" font-size="23" font-weight="700">20 min</text>
+<text x="42" y="303" fill="#c1cee3" font-size="20" font-weight="400">Illustrative schedule  /  Each bar uses a scale of 0 to 60 minutes.</text>
+</svg>

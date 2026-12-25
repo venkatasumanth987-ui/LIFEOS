@@ -1,6 +1,6 @@
 # LIFEOS | Academic planner
 
-**What should I study next?** LIFEOS helps college students choose a priority, plan a study session and keep track of upcoming deadlines in one dashboard.
+LIFEOS is a student planner built around one question. **What should I work on in the time I have today?** The dashboard brings deadlines, priorities and focus sessions together.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=vercel&logoColor=white)](https://lifeos-murex-two.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-57418B?style=for-the-badge&logo=github&logoColor=white)](./src/)
@@ -9,24 +9,47 @@
 
 [![LIFEOS daily briefing and task priorities](https://github.com/user-attachments/assets/434dca97-cf31-40fb-9e27-54de7cdaa4b5)](https://lifeos-murex-two.vercel.app/)
 
-## Try the prototype
+## The problem
 
-Suppose you have a lab report due tomorrow, a quiz on Friday and an hour free between classes. Here’s one way to plan that hour in LIFEOS.
+A lab report is due tomorrow, a quiz is coming up and there is an hour between classes. A list of deadlines tells you when work is due. To decide where to start, you also need to know how long each task will take.
 
-1. **Add the work.** Use Quick Add to capture the lab report and quiz revision as separate tasks. Check the details in Tasks.
-2. **Choose a priority.** Open the daily briefing on the home dashboard. Compare the suggested priorities with your deadlines and decide which task needs attention first.
-3. **Plan the hour.** Use the Planner to set aside time for the report. Leave a shorter session for reviewing quiz questions.
-4. **Start a session.** Open Focus Mode and work on one task. When you finish, update the task list and review what remains.
+## How it works
 
-The prototype also includes a profile and a Copilot chat interface. The roadmap below describes the planned AI capabilities.
+### 1. Capture a deadline
 
-## Video walkthrough
+Enter `Lab report tomorrow` in Quick Add. The parser recognizes the relative date. Check the deadline and estimated duration before saving. Add quiz revision as a separate task so you can plan the two independently.
 
-[![Watch the LIFEOS prototype walkthrough on YouTube](https://img.youtube.com/vi/wUnT8jKcgSk/hqdefault.jpg)](https://youtu.be/wUnT8jKcgSk)
+![From a quick note to a scheduled task](./docs/readme/figure-1.svg)
+
+### 2. Make a plan for the next hour
+
+Review the daily priorities, choose a task and open Focus Mode. A possible split is 40 minutes for the report and 20 for quiz practice. If the report takes longer, revisit the remaining task in the planner.
+
+![One free hour between classes](./docs/readme/figure-2.svg)
+
+## Languages and tools
+
+| Tool | Role |
+| --- | --- |
+| TypeScript and React | Render the dashboard, planner, task editor and Copilot interface. |
+| CSS and Tailwind CSS | Style the layout, controls and task states. |
+| Vite and npm | Run the development server and build the frontend. |
+
+## Project structure
+
+```text
+LIFEOS/
+├── index.html          Browser entry point
+├── src/
+│   ├── main.tsx        React entry point
+│   ├── App.tsx         Views, task scoring and Quick Add
+│   └── index.css       Shared styles
+└── package.json        Dependencies and commands
+```
 
 ## Run locally
 
-LIFEOS uses React, TypeScript, Vite and Tailwind CSS. Install Node.js 18 or newer and npm, then run these commands from the directory where you want to keep the project.
+Use Node.js 22 and npm. Open the local address printed by Vite.
 
 ```bash
 git clone https://github.com/venkatasumanth987-ui/LIFEOS.git
@@ -35,37 +58,14 @@ npm ci
 npm run dev
 ```
 
-Open the address Vite prints in the terminal, usually [localhost:5173](http://localhost:5173). Keep the terminal open while you use the app.
+## Notes and resources
 
-To check the production build, stop the development server and run the following commands from the same folder.
+The [prototype](./src/App.tsx) uses a demo clock and scripted Copilot responses. Course document search, adaptive revision plans and deadline risk predictions are planned features. [Watch the walkthrough](https://youtu.be/wUnT8jKcgSk) to see the current interface.
 
-```bash
-npm run build
-npm run preview
-```
+Run `npm run build` and then `npm run preview` to inspect a production build.
 
-### Explore the code
+## About the author
 
-| File | What to look for |
-| --- | --- |
-| [src/main.tsx](./src/main.tsx) | Where React mounts the application |
-| [src/App.tsx](./src/App.tsx) | Dashboard, planner and task interactions |
-| [src/index.css](./src/index.css) | Shared styles |
-| [package.json](./package.json) | Dependencies and npm scripts |
+**[B Venkata Sumanth](https://github.com/venkatasumanth987-ui)**
 
-## Roadmap
-
-The first release covers daily planning. The next goal is to connect the work on a student’s calendar with the material they need to study.
-
-| Phase | Status | Scope |
-| --- | --- | --- |
-| 1. Daily planning | Live prototype | Dashboard, tasks, planner and focus sessions |
-| 2. Academic materials | Planned | Organize notes, PDFs, syllabi and previous papers by subject. Connect each topic to relevant assignments and exams. |
-| 3. Adaptive study plans | Planned | Use available time, deadlines and learning progress to recommend sessions. Flag weeks when the workload exceeds the time available. |
-| 4. Exam preparation | Planned | Support topic revision, mock exams, programming practice and viva preparation. |
-
-### How adaptive planning would work
-
-Imagine the lab report takes the full hour. The planner would check the quiz date, find the next available study period and suggest moving revision there. If time is short, it would highlight topics that still need practice and explain why they take priority.
-
-To support this workflow, we plan to explore secure sign-in, a backend for saving study history and document retrieval for answering questions from course materials. These features are still under consideration. The order of development may change as we learn how students use the prototype.
+I work on data analytics, machine learning and web applications. I enjoy turning a practical question into a project that others can run, explore and learn from.
