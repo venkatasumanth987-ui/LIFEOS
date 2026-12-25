@@ -1,17 +1,10 @@
-# 🦾 LIFEOS — Your AI Academic Operating System
+# LIFEOS | Academic planner
 
-### From managing tasks to understanding the student.
+LIFEOS brings daily priorities, study sessions and upcoming tasks into one student dashboard.
 
-## 🌐 Live Demo
+[Open the planner](https://lifeos-murex-two.vercel.app/) · [Watch the walkthrough](https://youtu.be/wUnT8jKcgSk)
 
-[![Live Demo](https://img.shields.io/badge/LIFEOS-Live_Demo-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lifeos-murex-two.vercel.app/)
-[![YouTube Demo](https://img.shields.io/badge/YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/wUnT8jKcgSk)
-
-**🌐 Live Website:** [Explore LIFEOS](https://lifeos-murex-two.vercel.app/)
-
-**🎥 Video Demo:** [Watch LIFEOS on YouTube](https://youtu.be/wUnT8jKcgSk)
-
----
+[![LIFEOS daily briefing and task priorities](https://github.com/user-attachments/assets/434dca97-cf31-40fb-9e27-54de7cdaa4b5)](https://lifeos-murex-two.vercel.app/)
 
 ## 🌟 What is LIFEOS?
 
