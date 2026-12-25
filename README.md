@@ -4,6 +4,7 @@ LIFEOS is a student planner built around one question. **What should I work on i
 
 [![Live Demo](./docs/readme/live-demo.svg)](https://lifeos-murex-two.vercel.app/)
 [![Watch Video](./docs/readme/watch-video.svg)](https://youtu.be/wUnT8jKcgSk)
+[![Ranking Logic](./docs/readme/ranking-logic.svg)](https://github.com/venkatasumanth987-ui/LIFEOS/blob/34d482da63a2349381d0d7ac38b2cdf3808d3d92/src/App.tsx#L67-L113)
 
 [![LIFEOS daily briefing and task priorities](https://github.com/user-attachments/assets/434dca97-cf31-40fb-9e27-54de7cdaa4b5)](https://lifeos-murex-two.vercel.app/)
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="60" viewBox="0 0 156 48" role="img" aria-label="Ranking Logic">
+  <title>Ranking Logic</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.75"><stop stop-color="#3b2833"/><stop offset="1" stop-color="#281621"/></linearGradient>
+  </defs>
+  <rect x=".5" y="1" width="155" height="46" rx="23" stroke="#bc5e7a" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffafbd" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+    <path d="M13 16h4m5 0h15m-24 8h4m5 0h11m-20 8h4m5 0h7" stroke-width="3"/>
+  </g>
+  <text x="44" y="29" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="15" fill="#fff" textLength="98" lengthAdjust="spacingAndGlyphs">Ranking Logic</text>
+</svg>
