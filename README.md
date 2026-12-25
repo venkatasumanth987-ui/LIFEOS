@@ -19,13 +19,13 @@ A lab report is due tomorrow, a quiz is coming up and there is an hour between c
 
 Enter `Lab report tomorrow` in Quick Add. The parser recognizes the relative date. Check the deadline and estimated duration before saving. Add quiz revision as a separate task so you can plan the two independently.
 
-![From a quick note to a scheduled task](./docs/readme/figure-1.svg)
+<p align="center"><img src="./docs/readme/tasks-and-due-dates.png" alt="Tasks and due dates" width="380"></p>
 
 ### 2. Make a plan for the next hour
 
 Review the daily priorities, choose a task and open Focus Mode. A possible split is 40 minutes for the report and 20 for quiz practice. If the report takes longer, revisit the remaining task in the planner.
 
-![One free hour between classes](./docs/readme/figure-2.svg)
+<p align="center"><img src="./docs/readme/daily-planner-and-schedule.png" alt="Daily planner and schedule" width="380"></p>
 
 ## Languages and tools
 
@@ -39,12 +39,12 @@ Review the daily priorities, choose a task and open Focus Mode. A possible split
 
 ```text
 LIFEOS/
-├── index.html          Browser entry point
-├── src/
-│   ├── main.tsx        React entry point
-│   ├── App.tsx         Views, task scoring and Quick Add
-│   └── index.css       Shared styles
-└── package.json        Dependencies and commands
+â”œâ”€â”€ index.html          Browser entry point
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ main.tsx        React entry point
+â”‚   â”œâ”€â”€ App.tsx         Views, task scoring and Quick Add
+â”‚   â””â”€â”€ index.css       Shared styles
+â””â”€â”€ package.json        Dependencies and commands
 ```
 
 ## Run locally
